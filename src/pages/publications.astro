@@ -6,8 +6,15 @@ const years = publicationsByYear();
 <Base title="Publications">
   <main class="wrap">
     <h2>Publications</h2>
+    <div class="side-layout side-layout--narrow">
+    <nav class="jump" aria-label="Jump to year">
+      <ul>
+        {years.map(([year]) => <li><a href={`#y${year}`}>{year}</a></li>)}
+      </ul>
+    </nav>
+    <div class="side-main">
     {years.map(([year, items]) => (
-      <section>
+      <section id={`y${year}`}>
         <span class="pubyear">{year}</span>
         <ul class="publist">
           {items.map((p) => (
@@ -25,5 +32,7 @@ const years = publicationsByYear();
         </ul>
       </section>
     ))}
+    </div>
+    </div>
   </main>
 </Base>

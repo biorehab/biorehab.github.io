@@ -140,6 +140,48 @@ main a:hover,main a:focus-visible{color:var(--brand);text-decoration-color:var(-
 .people a{text-decoration:none}
 .people a:hover .n{color:var(--brand)}
 
+/* ---- sticky "jump to" links on the right (Research, Publications, Patents, People, News) ----
+   Wide screens: the links sit in the empty margin to the right of the page,
+   so the content keeps its full width and stays centred.
+   Medium screens: a slim column on the right.  Phones: a row above the content.
+   .side-layout--narrow is for pages using the narrow .wrap (more spare margin). */
+html{scroll-behavior:smooth}
+.side-layout{position:relative}
+.side-main > section:first-child h3,
+.side-main > section:first-child .pubyear{margin-top:0}
+.side-main section{scroll-margin-top:24px}
+.jump{text-align:left}
+.jump ul{margin:0;padding:0;list-style:none}
+.jump a{display:block;padding:3px 0;font-size:.8rem;font-weight:400;color:#d14b4b;
+        text-decoration:underline;text-decoration-color:rgba(209,75,75,.3);text-underline-offset:3px;
+        white-space:nowrap;transition:color .13s ease,text-decoration-color .13s ease}
+.jump a::after{content:" \2192";opacity:.55}
+.jump a:hover,.jump a:focus-visible{color:var(--brand);text-decoration-color:currentColor}
+.jump a:hover::after{opacity:1}
+@media (min-width:1440px){
+  .side-layout .jump{position:absolute;top:0;bottom:0;left:calc(100% + 40px);width:150px}
+  .side-layout .jump ul{position:sticky;top:24px}
+}
+@media (min-width:1000px){
+  .side-layout--narrow .jump{position:absolute;top:0;bottom:0;left:calc(100% + 40px);width:150px}
+  .side-layout--narrow .jump ul{position:sticky;top:24px}
+}
+@media (min-width:761px) and (max-width:1439px){
+  .side-layout:not(.side-layout--narrow){display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:28px;align-items:start}
+  .side-layout:not(.side-layout--narrow) .side-main{grid-column:1;grid-row:1}
+  .side-layout:not(.side-layout--narrow) .jump{grid-column:2;grid-row:1;position:sticky;top:24px}
+}
+@media (min-width:761px) and (max-width:999px){
+  .side-layout--narrow{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:24px;align-items:start}
+  .side-layout--narrow .side-main{grid-column:1;grid-row:1}
+  .side-layout--narrow .jump{grid-column:2;grid-row:1;position:sticky;top:24px}
+  .side-layout--narrow .jump a{white-space:normal}
+}
+@media (max-width:760px){
+  .jump{margin-bottom:28px}
+  .jump ul{display:flex;flex-wrap:wrap;gap:6px 18px}
+}
+
 /* ---- project grid: title above, circular thumbnail (CV style) ---- */
 .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:34px 24px;
           margin:0 0 1em;padding:0;list-style:none}
