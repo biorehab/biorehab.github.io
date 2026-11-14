@@ -135,7 +135,18 @@ main a:hover,main a:focus-visible{color:var(--brand);text-decoration-color:var(-
 .people{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:28px 22px;
         margin:0;padding:0;list-style:none}
 .people li{text-align:center}
-.people img{width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--rule);display:block}
+/* photo frame: white mat + thin outline ring + soft shadow.
+   To try other looks, change just these two numbers:
+     --photo-radius  corner rounding  (0 = square, 8px subtle, 14px soft, 22px very round)
+     --photo-mat     white mat width  (0 = no mat, 4–8px works well)                    */
+.people{--photo-radius:14px;--photo-mat:6px}
+.people img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;display:block;
+            border:var(--photo-mat) solid #fff;border-radius:var(--photo-radius);background:#fff;
+            box-shadow:0 0 0 1px var(--rule),0 1px 2px rgba(0,0,0,.05),0 8px 18px -10px rgba(0,0,0,.25);
+            transition:transform .18s ease,box-shadow .18s ease}
+.people li:hover img{transform:translateY(-3px);
+            box-shadow:0 0 0 1px var(--rule),0 2px 4px rgba(0,0,0,.06),0 14px 26px -12px rgba(0,0,0,.3)}
+.people a:hover img{box-shadow:0 0 0 1px rgba(192,0,0,.5),0 2px 4px rgba(0,0,0,.06),0 14px 26px -12px rgba(0,0,0,.3)}
 .people .n{display:block;margin-top:9px;font-size:.92rem;font-weight:600;color:var(--ink);line-height:1.35}
 .people .r{display:block;font-size:.84rem;color:var(--muted)}
 .people a{text-decoration:none}
@@ -182,6 +193,17 @@ html{scroll-behavior:smooth}
   .jump{margin-bottom:28px}
   .jump ul{display:flex;flex-wrap:wrap;gap:6px 18px}
 }
+
+/* ---- alumni: two columns of name / degree / where they are now ---- */
+.alumni{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 48px}
+.alumni h4{margin:0 0 .4em;font-size:.95rem;color:var(--ink)}
+.alumni ul{margin:0;padding:0;list-style:none}
+.alumni li{padding:7px 0;border-bottom:1px solid var(--rule);line-height:1.45;font-size:.88rem}
+.alumni .n{font-weight:600;color:var(--ink);text-decoration:none}
+.alumni a.n:hover{color:var(--brand)}
+.alumni .y{color:var(--muted)}
+.alumni .w{font-style:italic}
+.alumni .keep{white-space:nowrap}
 
 /* ---- project grid: title above, circular thumbnail (CV style) ---- */
 .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:34px 24px;

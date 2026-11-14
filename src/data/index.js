@@ -15,6 +15,7 @@ export const mdInline = (text) => (text ? marked.parseInline(String(text)) : '')
 
 import publicationsYaml from './publications.yml?raw';
 import teamYaml from './team.yml?raw';
+import alumniYaml from './alumni.yml?raw';
 import patentsYaml from './patents.yml?raw';
 import newsYaml from './news.yml?raw';
 import projectsYaml from './projects.yml?raw';
@@ -23,6 +24,7 @@ import focusYaml from './focus.yml?raw';
 
 export const publications = yaml.load(publicationsYaml) ?? [];
 export const team = yaml.load(teamYaml) ?? [];
+export const alumni = yaml.load(alumniYaml) ?? [];
 export const patents = yaml.load(patentsYaml) ?? {};
 export const news = yaml.load(newsYaml) ?? [];
 export const projects = yaml.load(projectsYaml) ?? [];

@@ -18,11 +18,6 @@
 #   photo: prem.jpg
 #   link: team/#post-docs
 
-- name: Monisha Yuvaraj
-  position: Post Doctoral Researcher
-  photo: monisha.jpeg
-  link: team/#post-docs
-
 - name: Arjunram P
   position: PhD Student
   photo: arjun.jpg
@@ -52,26 +47,6 @@
   position: PhD Student
   photo: diwakar.jpg
   link: team/#phd-students
-
-- name: Lavanya Varshini 
-  position: MS Student
-  photo: lavanya.jpg
-  link: team/#ms-students
-
-- name: Vaideesh Ragavan
-  position: MS Student
-  photo: vaideesh.jpg
-  link: team/#ms-students
-
-- name: Kabilan V 
-  position: MS Student
-  photo: kabilan.jpg
-  link: team/#ms-students
-
-- name: Minusha K
-  position: MS Student
-  photo: minusha.jpg
-  link: team/#ms-students
 
 - name: Adarsh Moses
   position: MS Student

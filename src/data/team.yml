@@ -2,30 +2,32 @@
   position: Faculty
   photo: siva.jpg
   link: team/#Faculty
+  url: https://siva82kb.github.io
 - name: Ritwika Choudhuri
   position: Post Doctoral Researcher
   photo: ritwika.jpg
   link: team/#post-docs
-- name: Monisha Yuvaraj
-  position: Post Doctoral Researcher
-  photo: monisha.jpeg
-  link: team/#post-docs
+  url: https://www.linkedin.com/in/ritwika-choudhuri-9008903b
 - name: Arjunram P
   position: PhD Student
   photo: arjun.jpg
   link: team/#phd-students
+  url: https://www.linkedin.com/in/arjunramparassouramane
 - name: Neelakshi Ganguly
   position: PhD Student
   photo: neelakshi.png
   link: team/#phd-students
+  url: https://neelakshi5597.github.io
 - name: Parvathy Neelakandan
   position: PhD Student
   photo: parvathy.png
   link: team/#phd-students
+  url: https://parvn.github.io
 - name: Charles Jebaraj
   position: PhD Student
   photo: charles_j.jpg
   link: team/#phd-students
+  url: https://www.linkedin.com/in/charles-jebaraj-5b957866/
 - name: Pooja Vinayagamoorthy
   position: PhD Student
   photo: pooja.png
@@ -34,38 +36,26 @@
   position: PhD Student
   photo: diwakar.jpg
   link: team/#phd-students
-- name: Lavanya Varshini
-  position: MS Student
-  photo: lavanya.jpg
-  link: team/#ms-students
-- name: Vaideesh Ragavan
-  position: MS Student
-  photo: vaideesh.jpg
-  link: team/#ms-students
-- name: Kabilan V
-  position: MS Student
-  photo: kabilan.jpg
-  link: team/#ms-students
-- name: Minusha K
-  position: MS Student
-  photo: minusha.jpg
-  link: team/#ms-students
+  url: https://www.linkedin.com/in/bk-diwakar-reddy
 - name: Jerome D Immanuel Victor
   position: MS Student
   photo: jerome.jpeg
   link: team/#ms-students
+- name: Magesh Kumar S
+  position: MS Student
+  photo: magesh.jpeg
+  link: team/#ms-students
+  url: https://www.linkedin.com/in/mageshkumar03/
 - name: Sriramachandran V
   position: Project Research Scientist
   photo: rama.JPG
   link: team/#project-staff
+  url: https://www.linkedin.com/in/sriramachandran-v-026495135
 - name: Sujith Christopher
   position: Project Research Scientist
   photo: sujithc.jpg
   link: team/#project-staff
-# - name: Thiagu S
-#   position: Project Research Scientist
-#   photo: thiagu.jpg
-#   link: team/#project-staff
+  url: https://sujithchristopher.github.io/
 - name: Lishwanth R K
   position: Project Research Scientist
   photo: lishwanth.jpg
@@ -74,10 +64,12 @@
   position: Project Research Scientist
   photo: gokul.jpg
   link: team/#project-staff
+  url: https://github.com/GokulrajE
 - name: JAYASURYA R
   position: Project Research Scientist
   photo: Jayasurya.jpg
   link: team/#project-staff
+  url: https://github.com/jayasurya-1
 - name: Dheephiga K.R
   position: Project Research Scientist
   photo: dheepiga.jpeg
@@ -86,6 +78,11 @@
   position: Project Research Scientist
   photo: steffi.jpeg
   link: team/#project-staff
+- name: Susindhar S
+  position: Project Associate
+  photo: susindhar.jpeg
+  link: team/#project-staff
+  url: https://www.linkedin.com/in/susindhar-s-a04551226
 # - name: Poornima R
 #   position: Junior Research Fellow
 #   photo: poornima.jpeg
