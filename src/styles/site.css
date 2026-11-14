@@ -208,18 +208,16 @@ html{scroll-behavior:smooth}
 /* ---- project grid: title above, circular thumbnail (CV style) ---- */
 .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:34px 24px;
           margin:0 0 1em;padding:0;list-style:none}
-.projects a{display:block;text-decoration:none;text-align:center}
+.projects .proj{display:block;text-align:center}
 
 .projects .n{display:block;font-size:.92rem;font-weight:600;color:var(--ink);line-height:1.35;
              margin-bottom:10px;transition:color .13s ease}
-.projects a:hover .n{color:var(--brand)}
 
 .projects .disc{
   width:100%;max-width:150px;aspect-ratio:1;margin:0 auto;border-radius:50%;
   display:grid;place-items:center;
   transition:transform .16s ease;
 }
-.projects a:hover .disc{transform:translateY(-3px)}
 .projects .disc img{width:100%;height:100%;object-fit:contain;display:block}
 
 /* no photograph yet — a tinted circle carrying the name, as in the CV */

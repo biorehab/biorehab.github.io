@@ -22,8 +22,7 @@ const orphans = projects.filter((p) => !SECTIONS.includes(p.group));
   <main class="wrap">
     <h2>Research</h2>
 
-    <p class="lead">The following are the current ongoing projects in the group. Click on any
-      project to see its dedicated page.</p>
+    <p class="lead">The following are the current ongoing projects in the group.</p>
 
     {sections.map(([name, items]) => (
       <section>
@@ -31,13 +30,13 @@ const orphans = projects.filter((p) => !SECTIONS.includes(p.group));
         <ul class="projects">
           {items.map((p) => (
             <li>
-              <a href={`/research/${p.slug}/`}>
+              <div class="proj">
                 <span class="n">{p.name}</span>
                 {p.image
                   ? <span class="disc"><img src={`/images/projects/${p.image}`} alt={p.name} loading="lazy" /></span>
                   : <span class="disc disc--text">{p.name}</span>}
                 {p.short && <span class="short">{p.short}</span>}
-              </a>
+              </div>
             </li>
           ))}
         </ul>
