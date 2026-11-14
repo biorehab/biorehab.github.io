@@ -13,8 +13,15 @@ for (const n of news) {
 <Base title="News">
   <main class="wrap wrap--wide">
     <h2>News</h2>
+    <div class="side-layout">
+    <nav class="jump" aria-label="Jump to year">
+      <ul>
+        {[...byYear.keys()].map((year) => <li><a href={`#y${year}`}>{year}</a></li>)}
+      </ul>
+    </nav>
+    <div class="side-main">
     {[...byYear].map(([year, items]) => (
-      <section class="newsyear">
+      <section class="newsyear" id={`y${year}`}>
         <h3 class="pubyear">{year}</h3>
         <div class="newsgrid">
           {items.map((n) => (
@@ -27,5 +34,7 @@ for (const n of news) {
         </div>
       </section>
     ))}
+    </div>
+    </div>
   </main>
 </Base>
