@@ -1,0 +1,58 @@
+# Patents, shown on the Patents page. Newest first within each list.
+#
+#   title:    patent title
+#   number:   Indian patent number (granted) or application number (filed)
+#   date:     date granted (granted) or date filed (filed)
+#   authors:  inventors
+#   application, filed:  optional (granted only) — the original application number and filing date
+#   label:    optional (filed only) — replaces "Indian Provisional Application No.",
+#             e.g. "PCT International Application No."
+#
+# When a filed patent is granted, move it from `filed` to `granted`
+# and replace the application number with the patent number.
+
+granted:
+  - title: An Apparatus for the Rehabilitation of Ankle and Toe Function (ATOBOT)
+    number: "605702"
+    date: 12 October 2026
+    authors: Neelakshi Ganguly, Lishwanth RK, Manish Anand, Sujatha Srinivasan, Sivakumar Balasubramanian
+  - title: An arm rehabilitation robot and a method for upper-limb training and assessment
+    number: "466323"
+    date: 6 November 2023
+    authors: Sandeep Guguloth, Sujatha Srinivasan, Sivakumar Balasubramanian
+  - title: Modular and portable plug-and-train robot for providing hand rehabilitation
+    number: "442706"
+    date: 3 August 2023
+    authors: Aravind Nehrujee, Sujatha Srinivasan, Sivakumar Balasubramanian
+
+filed:
+  - title: "NOARK+: An Actuated Cable-Driven System for Assisted Planar Upper-Limb Rehabilitation"
+    number: "202641134328"
+    label: Indian Patent Application No.
+    date: 9 November 2026
+    authors: Vaideesh Ragavan, Sujith Christopher, Lishwanth RK, Sivakumar Balasubramanian
+  - title: Multi-Board Balance Platform for Static, Dynamic and Perturbed Balance Training and Assessment (DYNABO)
+    number: "202641102303"
+    label: Indian Patent Application No.
+    authors: Lishwanth RK, Sivakumar Balasubramanian
+  - title: An Apparatus for the Rehabilitation of Ankle and Toe Function (ATOBOT) – PCT International Application
+    number: PCT/IN2026/052158
+    label: PCT International Application No.
+    date: 16 October 2026
+    authors: Neelakshi Ganguly, Lishwanth RK, Manish Anand, Sujatha Srinivasan, Sivakumar Balasubramanian
+  - title: System and method for assessment and training in balance rehabilitation
+    number: "202541025882"
+    date: 21 March 2025
+    authors: Arjun Ram P, Sivakumar Balasubramanian
+  - title: An arm movement tracking assembly for tracking movement of a user's upper limb or arm
+    number: "202541006822"
+    date: 28 January 2025
+    authors: Sujith Christopher, Sivakumar Balasubramanian
+  - title: Multi-functional hand rehabilitation device
+    number: "202341051049"
+    date: 28 July 2023
+    authors: Sriramachandran V, Aravind Nehrujee, Sivakumar Balasubramanian
+  - title: A single-DOF Mobile Arm Support for Therapeutic and Assistive applications (MARS)
+    number: "202341031441"
+    date: 3 May 2023
+    authors: Prem Kumar, Aravind Nehrujee, Sujatha Srinivasan, Sivakumar Balasubramanian

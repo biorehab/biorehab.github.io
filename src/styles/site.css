@@ -126,6 +126,7 @@ main a:hover,main a:focus-visible{color:var(--brand);text-decoration-color:var(-
 .publist .t{color:var(--ink);font-weight:600;font-size:1rem;line-height:1.45;display:block;margin-bottom:.25em}
 .publist .a{font-size:.88rem;color:var(--muted);display:block;margin-bottom:.3em}
 .publist .v{font-size:.87rem}
+.publist .pat-app{display:block;margin-top:.15em}
 .tag{display:inline-block;font-size:.74rem;color:var(--brand);border:1px solid rgba(192,0,0,.3);
      border-radius:999px;padding:1px 9px;margin:6px 5px 0 0;text-decoration:none}
 .tag:hover{background:var(--brand);color:#fff}

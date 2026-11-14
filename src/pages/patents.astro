@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import { patents } from '../data/index.js';
+const granted = patents.granted ?? [];
+const filed = patents.filed ?? [];
+---
+<Base title="Patents">
+  <main class="wrap">
+    <h2>Patents</h2>
+    <div class="side-layout side-layout--narrow">
+    <nav class="jump" aria-label="Jump to section">
+      <ul>
+        {granted.length > 0 && <li><a href="#granted">Granted</a></li>}
+        {filed.length > 0 && <li><a href="#filed">Filed</a></li>}
+      </ul>
+    </nav>
+    <div class="side-main">
+
+    {granted.length > 0 && (
+      <section id="granted">
+        <h3>Granted</h3>
+        <ul class="publist">
+          {granted.map((p) => (
+            <li>
+              <span class="t">{p.title}</span>
+              <span class="a">{p.authors}</span>
+              <span class="v">Indian Patent No. {p.number} · Granted {p.date}</span>
+              {p.application && <span class="v muted pat-app">Application No. {p.application}{p.filed && `, filed ${p.filed}`}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {filed.length > 0 && (
+      <section id="filed">
+        <h3>Filed</h3>
+        <ul class="publist">
+          {filed.map((p) => (
+            <li>
+              <span class="t">{p.title}</span>
+              <span class="a">{p.authors}</span>
+              <span class="v">{p.label ?? 'Indian Provisional Application No.'} {p.number}{p.date && ` · Filed ${p.date}`}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    </div>
+    </div>
+  </main>
+</Base>
