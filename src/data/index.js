@@ -6,6 +6,12 @@
  * so this works both in `npm run dev` and in the production build.
  */
 import yaml from 'js-yaml';
+import { marked } from 'marked';
+
+/** Render a Markdown block (paragraphs, lists, links) to HTML. */
+export const md = (text) => (text ? marked.parse(String(text)) : '');
+/** Render one line of Markdown (links, bold, …) to HTML, without a wrapping <p>. */
+export const mdInline = (text) => (text ? marked.parseInline(String(text)) : '');
 
 import publicationsYaml from './publications.yml?raw';
 import teamYaml from './team.yml?raw';

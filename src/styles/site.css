@@ -101,6 +101,21 @@ main a:hover,main a:focus-visible{color:var(--brand);text-decoration-color:var(-
 .news li{padding:13px 0;border-bottom:1px solid var(--rule);display:flex;gap:18px;align-items:baseline}
 .news .date{flex:0 0 150px;color:var(--muted);font-size:.84rem}
 .news .head{font-size:.96rem;color:var(--ink)}
+
+/* ---- news page: card grid ---- */
+.newsyear .pubyear{margin-top:2em}
+.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.newscard{border:1px solid var(--rule);border-top:3px solid var(--brand);border-radius:6px;
+          padding:18px 20px;background:#fff;min-width:0;overflow-wrap:anywhere;
+          transition:box-shadow .15s ease}
+.newscard:hover{box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.newscard .date{margin:0 0 4px;font-size:.8rem;color:var(--muted)}
+.newscard .head{margin:0 0 8px;font-size:1rem;line-height:1.4;font-weight:600;color:var(--ink)}
+.newscard .details{font-size:.88rem;line-height:1.6;color:var(--body)}
+.newscard .details p{margin:.5em 0 0}
+.newscard .details p:first-child{margin-top:0}
+.newscard .details ul{margin:.5em 0 0;padding-left:1.2em}
+@media(max-width:760px){.newsgrid{grid-template-columns:1fr}}
 .more{display:inline-block;margin-top:18px;font-size:.9rem}
 
 /* ---- publications ---- */

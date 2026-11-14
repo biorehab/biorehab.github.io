@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import FocusAreas from '../components/FocusAreas.astro';
-import { news } from '../data/index.js';
+import { news, mdInline } from '../data/index.js';
 ---
 <Base>
   <main class="wrap">
@@ -26,7 +26,7 @@ import { news } from '../data/index.js';
     <h3>News</h3>
     <ul class="news">
       {news.slice(0, 6).map((n) => (
-        <li><span class="date">{n.date}</span><span class="head">{n.headline}</span></li>
+        <li><span class="date">{n.date}</span><span class="head" set:html={mdInline(n.headline)} /></li>
       ))}
     </ul>
     <a class="more" href="/news/">All news →</a>

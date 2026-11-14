@@ -8,6 +8,30 @@ permalink: /allnews.html
 
 # News
 
+## 2026
+
+#### - **Oct 31, 2026: Farewell and Best Wishes to Monisha!**
+
+We are excited to announce that our student Dr. Monisha will begin her postdoctoral research at the Shirley Ryan AbilityLab. She will work with Dr. Milap Sandhu to study motor control in multiple sclerosis using high density EMG decomposition. We wish Monisha all the best in her new role!
+
+#### - **Oct 5-6, 2026: 16th Annual Research Day Awards, CMC Vellore**
+Congratulations to Neelakshi Ganguly, Parvathy Neelakandan, Pooja Vinayagamoorthy and Sujith Christopher for poster presentation awards at the 16th Annual Research day at CMC Vellore. 
+
+## - **Aug 7, 2026:  VIT - BioMET'26 Awards** 
+Congratulations to Neelakshi Ganguly for winning the VIT Three Minute Presentation Award and Sujith Christopher for winning the VIT Best E-Poster Presentation Award at the International Conference on Biomaterials, Bioengineering and Biotheranostics (BioMET’26) held during August 5-7, 2026 in Vellore.
+
+## - **April 12, 2026:  IFNR Annual Conference Awards** 
+Congratulations to Neelakshi Ganguly and Sujith Christopher for winning E-poster Competition awards and Charles Jebaraj for Travel Bursary at the 2nd International Tele Neuro Rehabilitation Conference (ITNRCON 2026) & 14th Annual Conference of IFNR (IFNRCON2026) held during April 9-12, 2026 in Mumbai.
+
+#### - **Feb 5, 2026: NOARK technology transfer!**
+
+Another milestone for our group! NOARK (Not Just an Arm Skateboard), our gamified and portable arm rehabilitation device, is on its way to the market. CMC Vellore has licensed the patented technology to Dhariki Labs Pvt. Ltd., and the Technology Transfer Agreement was signed on 5 February 2026.
+
+NOARK began as Sujith Christopher's MS Bioengineering thesis. It uses fiducial markers and an ordinary camera to track arm movements in real time and turn therapy into a game, which keeps patients engaged and gives therapists objective data on their progress. It works on or off a table, at home or in the clinic, and could be useful well beyond stroke.
+
+Grateful to everyone who helped make this happen, especially our collaborators from the Departments of Neurological Sciences and Physical Medicine & Rehabilitation, CMC Vellore.
+
+Congratulations to the whole team! Wishing Dhariki Labs all the best as they take NOARK to patients and clinics!
 
 
 ## 2025
@@ -19,6 +43,12 @@ Monisha successfully defended her PhD work on “EMG-based Movement Intent Detec
 #### - **Oct 30 - 31, 2025: 15th Annual Research Day, CMC Vellore**
 
 The 15th Annual Research Day was held on October 30–31 at the Bagayam Campus, Vellore, where five students from our group presented posters in the Research Scholars and MS students categories. Our PhD scholar Neelakshi Ganguly and Project Research Engineers Sriramachandran and Lishwanth RK won second place for their poster in the Research Scholar category. Congratulations on this wonderful achievement and wishing you many more successes ahead! :)
+
+#### - **Oct 30 - 31, 2025: 15th Annual Research Day, CMC Vellore**
+
+#### - **July 1, 2025: Welcome back, Diwakar!**
+
+Our former MS student, Diwakar Reddy, has rejoined the group as a PhD scholar! He will be working on the causal role of robotic assistance in sensorimotor recovery, in collaboration with Dr. Varadhan SKM from the Dept. of Applied Mechanics and Biomedical Engineering, IIT Madras. Welcome back, Diwakar, we look forward to the exciting work ahead! :)
 
 #### - **June 30 - July 5, 2025: AI Rehackathon, 2025**
 
