@@ -1,0 +1,246 @@
+/* ==========================================================================
+   BioRehab Group — site styles
+   One stylesheet for the whole site. Edit here, every page follows.
+   ========================================================================== */
+
+:root{
+  --ink:#3c3c3c; --body:#5f5f5f; --muted:#8c8c8c; --rule:#e4e4e4;
+  /* brand red, sampled from logo.svg */
+  --brand:#c00000; --brand-dk:#9a0000;
+  --sans:'Inter',Roboto,-apple-system,system-ui,sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+body{
+  margin:0;background:#fff;color:var(--body);
+  font:16.5px/1.68 var(--sans);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ~72 characters per line — the comfortable range for continuous reading */
+.wrap{max-width:700px;margin:0 auto;padding:0 28px}
+.wrap--wide{max-width:1120px}
+a{color:inherit}
+
+/* visually hidden, but read by screen readers and search engines */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+         clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:2px}
+
+/* ---- header: full width, logo left, nav right ---- */
+header.site{border-bottom:1px solid var(--rule);background:#fff}
+header.site .bar{width:100%;padding:0 28px;display:flex;align-items:center;
+                 justify-content:space-between;gap:26px;min-height:52px;flex-wrap:wrap}
+header.site nav{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+header.site nav a{text-decoration:none;font-size:.86rem;color:var(--body);white-space:nowrap;
+                  transition:color .13s ease}
+header.site nav a:hover,header.site nav a:focus-visible{color:var(--brand)}
+header.site nav a.current{font-weight:600;color:#222}
+header.site nav a.current:hover{color:var(--brand)}
+header.site .wordmark{display:flex;align-items:center;text-decoration:none;flex:0 0 auto}
+header.site .wordmark img{height:34px;width:auto;display:block}
+header.site .wordmark:hover{opacity:.78}
+
+/* ---- page body ---- */
+main.wrap{padding-top:44px;padding-bottom:10px}
+
+p{margin:0 0 1.05em}
+
+/* page title, with a thin rule tucked close underneath */
+h2{
+  font-size:1.5rem;font-weight:600;color:var(--ink);line-height:1.3;
+  margin:0 0 1.1em;
+  padding-bottom:.22em;
+  border-bottom:1px solid var(--rule);
+}
+
+/* standalone rules, if ever used in body copy */
+hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+
+h3{font-size:1.06rem;font-weight:600;color:var(--ink);margin:2.4em 0 .9em;
+   padding-bottom:.4em;border-bottom:2px solid var(--brand);display:inline-block}
+
+h4{font-size:.98rem;font-weight:600;color:var(--ink);margin:2em 0 .7em}
+
+main a{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(192,0,0,.35);
+       text-underline-offset:3px;transition:color .13s ease,text-decoration-color .13s ease}
+main a:hover,main a:focus-visible{color:var(--brand);text-decoration-color:var(--brand)}
+
+.lead{font-size:1.05rem}
+.hero-figure{display:block;width:100%;max-width:520px;height:auto;margin:0 auto 34px}
+.muted{color:var(--muted)}
+
+/* ---- collapsible focus areas ---- */
+.focus{margin:1.4em 0 1.8em;border-top:1px solid var(--rule)}
+.focus details{border-bottom:1px solid var(--rule)}
+.focus summary{
+  list-style:none;cursor:pointer;padding:12px 26px 12px 0;position:relative;
+  font-size:.98rem;font-weight:500;color:var(--ink);transition:color .13s ease;
+}
+.focus summary::-webkit-details-marker{display:none}
+.focus summary:hover,.focus details[open] summary{color:var(--brand)}
+/* chevron */
+.focus summary::after{
+  content:"";position:absolute;right:6px;top:50%;width:7px;height:7px;
+  border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;
+  transform:translateY(-70%) rotate(45deg);transition:transform .18s ease;
+}
+.focus details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.focus .body{padding:0 26px 16px 0;font-size:.9rem;line-height:1.65;color:var(--muted)}
+.focus .body p{margin:0 0 .7em}
+.focus .body p:last-child{margin-bottom:0}
+
+@media (prefers-reduced-motion: reduce){
+  .focus summary::after{transition:none}
+}
+
+/* ---- news list ---- */
+.news{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.news li{padding:13px 0;border-bottom:1px solid var(--rule);display:flex;gap:18px;align-items:baseline}
+.news .date{flex:0 0 150px;color:var(--muted);font-size:.84rem}
+.news .head{font-size:.96rem;color:var(--ink)}
+
+/* ---- news page: card grid ---- */
+.newsyear .pubyear{margin-top:2em}
+.newsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.newscard{border:1px solid var(--rule);border-top:3px solid var(--brand);border-radius:6px;
+          padding:18px 20px;background:#fff;min-width:0;overflow-wrap:anywhere;
+          transition:box-shadow .15s ease}
+.newscard:hover{box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.newscard .date{margin:0 0 4px;font-size:.8rem;color:var(--muted)}
+.newscard .head{margin:0 0 8px;font-size:1rem;line-height:1.4;font-weight:600;color:var(--ink)}
+.newscard .details{font-size:.88rem;line-height:1.6;color:var(--body)}
+.newscard .details p{margin:.5em 0 0}
+.newscard .details p:first-child{margin-top:0}
+.newscard .details ul{margin:.5em 0 0;padding-left:1.2em}
+@media(max-width:760px){.newsgrid{grid-template-columns:1fr}}
+.more{display:inline-block;margin-top:18px;font-size:.9rem}
+
+/* ---- publications ---- */
+.pubyear{font-size:.8rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+         color:var(--brand);margin:2.6em 0 .9em;border:0;padding:0;display:block}
+.publist{margin:0;padding:0;list-style:none}
+.publist li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.publist .t{color:var(--ink);font-weight:600;font-size:1rem;line-height:1.45;display:block;margin-bottom:.25em}
+.publist .a{font-size:.88rem;color:var(--muted);display:block;margin-bottom:.3em}
+.publist .v{font-size:.87rem}
+.publist .pat-app{display:block;margin-top:.15em}
+.tag{display:inline-block;font-size:.74rem;color:var(--brand);border:1px solid rgba(192,0,0,.3);
+     border-radius:999px;padding:1px 9px;margin:6px 5px 0 0;text-decoration:none}
+.tag:hover{background:var(--brand);color:#fff}
+
+/* ---- people grid ---- */
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:28px 22px;
+        margin:0;padding:0;list-style:none}
+.people li{text-align:center}
+/* photo frame: white mat + thin outline ring + soft shadow.
+   To try other looks, change just these two numbers:
+     --photo-radius  corner rounding  (0 = square, 8px subtle, 14px soft, 22px very round)
+     --photo-mat     white mat width  (0 = no mat, 4–8px works well)                    */
+.people{--photo-radius:14px;--photo-mat:6px}
+.people img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;display:block;
+            border:var(--photo-mat) solid #fff;border-radius:var(--photo-radius);background:#fff;
+            box-shadow:0 0 0 1px var(--rule),0 1px 2px rgba(0,0,0,.05),0 8px 18px -10px rgba(0,0,0,.25);
+            transition:transform .18s ease,box-shadow .18s ease}
+.people li:hover img{transform:translateY(-3px);
+            box-shadow:0 0 0 1px var(--rule),0 2px 4px rgba(0,0,0,.06),0 14px 26px -12px rgba(0,0,0,.3)}
+.people a:hover img{box-shadow:0 0 0 1px rgba(192,0,0,.5),0 2px 4px rgba(0,0,0,.06),0 14px 26px -12px rgba(0,0,0,.3)}
+.people .n{display:block;margin-top:9px;font-size:.92rem;font-weight:600;color:var(--ink);line-height:1.35}
+.people .r{display:block;font-size:.84rem;color:var(--muted)}
+.people a{text-decoration:none}
+.people a:hover .n{color:var(--brand)}
+
+/* ---- sticky "jump to" links on the right (Research, Publications, Patents, People, News) ----
+   Wide screens: the links sit in the empty margin to the right of the page,
+   so the content keeps its full width and stays centred.
+   Medium screens: a slim column on the right.  Phones: a row above the content.
+   .side-layout--narrow is for pages using the narrow .wrap (more spare margin). */
+html{scroll-behavior:smooth}
+.side-layout{position:relative}
+.side-main > section:first-child h3,
+.side-main > section:first-child .pubyear{margin-top:0}
+.side-main section{scroll-margin-top:24px}
+.jump{text-align:left}
+.jump ul{margin:0;padding:0;list-style:none}
+.jump a{display:block;padding:3px 0;font-size:.8rem;font-weight:400;color:#d14b4b;
+        text-decoration:underline;text-decoration-color:rgba(209,75,75,.3);text-underline-offset:3px;
+        white-space:nowrap;transition:color .13s ease,text-decoration-color .13s ease}
+.jump a::after{content:" \2192";opacity:.55}
+.jump a:hover,.jump a:focus-visible{color:var(--brand);text-decoration-color:currentColor}
+.jump a:hover::after{opacity:1}
+@media (min-width:1440px){
+  .side-layout .jump{position:absolute;top:0;bottom:0;left:calc(100% + 40px);width:150px}
+  .side-layout .jump ul{position:sticky;top:24px}
+}
+@media (min-width:1000px){
+  .side-layout--narrow .jump{position:absolute;top:0;bottom:0;left:calc(100% + 40px);width:150px}
+  .side-layout--narrow .jump ul{position:sticky;top:24px}
+}
+@media (min-width:761px) and (max-width:1439px){
+  .side-layout:not(.side-layout--narrow){display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:28px;align-items:start}
+  .side-layout:not(.side-layout--narrow) .side-main{grid-column:1;grid-row:1}
+  .side-layout:not(.side-layout--narrow) .jump{grid-column:2;grid-row:1;position:sticky;top:24px}
+}
+@media (min-width:761px) and (max-width:999px){
+  .side-layout--narrow{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:24px;align-items:start}
+  .side-layout--narrow .side-main{grid-column:1;grid-row:1}
+  .side-layout--narrow .jump{grid-column:2;grid-row:1;position:sticky;top:24px}
+  .side-layout--narrow .jump a{white-space:normal}
+}
+@media (max-width:760px){
+  .jump{margin-bottom:28px}
+  .jump ul{display:flex;flex-wrap:wrap;gap:6px 18px}
+}
+
+/* ---- alumni: two columns of name / degree / where they are now ---- */
+.alumni{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 48px}
+.alumni h4{margin:0 0 .4em;font-size:.95rem;color:var(--ink)}
+.alumni ul{margin:0;padding:0;list-style:none}
+.alumni li{padding:7px 0;border-bottom:1px solid var(--rule);line-height:1.45;font-size:.88rem}
+.alumni .n{font-weight:600;color:var(--ink);text-decoration:none}
+.alumni a.n:hover{color:var(--brand)}
+.alumni .y{color:var(--muted)}
+.alumni .w{font-style:italic}
+.alumni .keep{white-space:nowrap}
+
+/* ---- project grid: title above, circular thumbnail (CV style) ---- */
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:34px 24px;
+          margin:0 0 1em;padding:0;list-style:none}
+.projects .proj{display:block;text-align:center}
+
+.projects .n{display:block;font-size:.92rem;font-weight:600;color:var(--ink);line-height:1.35;
+             margin-bottom:10px;transition:color .13s ease}
+
+.projects .disc{
+  width:100%;max-width:150px;aspect-ratio:1;margin:0 auto;border-radius:50%;
+  display:grid;place-items:center;
+  transition:transform .16s ease;
+}
+.projects .disc img{width:100%;height:100%;object-fit:contain;display:block}
+
+/* no photograph yet — a tinted circle carrying the name, as in the CV */
+.projects .disc--text{
+  background:rgba(192,0,0,.09);
+  color:var(--brand);font-weight:600;font-size:.88rem;line-height:1.3;
+  padding:14px;overflow-wrap:anywhere;
+}
+
+.projects .short{display:block;margin-top:9px;font-size:.8rem;color:var(--muted);line-height:1.45}
+
+/* ---- simple link lists (collaborations, open science) ---- */
+.linklist{margin:0 0 1.4em;padding:0;list-style:none}
+.linklist li{padding:9px 0;border-bottom:1px solid var(--rule);font-size:.96rem}
+
+footer.site{margin-top:64px;border-top:1px solid var(--rule);padding:22px 0 40px;
+            color:var(--muted);font-size:.82rem;text-align:center}
+
+@media(max-width:760px){
+  header.site .bar{justify-content:flex-start;gap:14px;padding-top:10px;padding-bottom:10px}
+  header.site nav{gap:14px}
+  header.site .wordmark img{height:30px}
+  .news li{flex-direction:column;gap:2px}
+  .news .date{flex:none}
+  main.wrap{padding-top:34px}
+}

@@ -1,0 +1,58 @@
+# Former members, shown in the Alumni section of the People page.
+#
+#   group:   heading for a column (e.g. PhD & Post-docs, Master students)
+#   name:    person's name
+#   years:   optional — years they were with us, e.g. 2019–2021
+#   now:     optional — where they are now
+#   url:     optional — makes the name a link (LinkedIn, personal site, …)
+
+- group: PhD & Post-docs
+  members:
+    - name: Dr. Ann David
+      now: Chief Technical Officer, Thryv Rehab Solutions
+      url: https://www.linkedin.com/in/ann-david-a2268479/
+    - name: Dr. Aravind Nehrujee
+      now: Post Doctoral Researcher, Shirley Ryan AbilityLab, USA
+      url: https://www.linkedin.com/in/aravind-nehrujee-4752349a/
+    - name: Dr. Prem Kumar M
+      now: Development Engineer, Carl Zeiss, Germany
+    - name: Dr. Monisha Yuvaraj
+      now: Post Doctoral Researcher, Shirley Ryan AbilityLab, USA
+      url: https://sites.google.com/view/monisha-yuvaraj/home
+
+- group: Master students
+  members:
+    - name: Shilpa Kodayath
+      years: 2014–2016
+    - name: Sandeep Guguloth
+      years: 2016–2018
+      now: PhD scholar, West Virginia University, USA
+    - name: Ramakrishnan R
+      years: 2016–2018
+      now: Design Engineer, Milacron India
+    - name: Timoth Dev
+      years: 2018–2020
+      now: Lead Data Scientist, Precision Healthcare
+    - name: Naveen Prasad
+      years: 2018–2020
+      now: PhD Scholar, Indian Institute of Technology, Madras
+    - name: Monika Rajakumari
+      years: 2019–2021
+      now: Research Assistant in RIMHS, University of Sharjah
+    - name: Tanya Subhash
+      years: 2019–2021
+      now: PhD Scholar, University of Southern California, USA
+      url: https://www.linkedin.com/in/tanya-subash-a42660241
+    - name: Sathish B
+      years: 2019–2021
+      now: Product lead and QA officer, Thryv Rehab Solutions
+      url: https://www.linkedin.com/in/sathish-balaraman-90318363/
+    - name: Samuel Elias
+      years: 2021–2023
+      now: Quality Control Officer, Thryv Rehab Solutions
+      url: https://www.linkedin.com/in/samuel-elias-986145273/
+    - name: Dyan
+      years: 2021–2023
+      now: Design Engineer, Kozhnosys, Pune
+    - name: Blessed Joshua A
+      years: 2021–2023

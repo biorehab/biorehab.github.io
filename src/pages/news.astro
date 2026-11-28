@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { news, md, mdInline } from '../data/index.js';
+
+// Group items by the 4-digit year in their date, keeping the file's order.
+const byYear = new Map();
+for (const n of news) {
+  const year = String(n.date ?? '').match(/\d{4}/)?.[0] ?? 'Earlier';
+  if (!byYear.has(year)) byYear.set(year, []);
+  byYear.get(year).push(n);
+}
+---
+<Base title="News">
+  <main class="wrap wrap--wide">
+    <h2>News</h2>
+    <div class="side-layout">
+    <nav class="jump" aria-label="Jump to year">
+      <ul>
+        {[...byYear.keys()].map((year) => <li><a href={`#y${year}`}>{year}</a></li>)}
+      </ul>
+    </nav>
+    <div class="side-main">
+    {[...byYear].map(([year, items]) => (
+      <section class="newsyear" id={`y${year}`}>
+        <h3 class="pubyear">{year}</h3>
+        <div class="newsgrid">
+          {items.map((n) => (
+            <article class="newscard">
+              <p class="date">{n.date}</p>
+              <h4 class="head" set:html={mdInline(n.headline)} />
+              {n.details && <div class="details" set:html={md(n.details)} />}
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+    </div>
+    </div>
+  </main>
+</Base>

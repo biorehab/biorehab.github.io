@@ -15,7 +15,7 @@ We are accepting students as a part of three institute Joint Degree (BMD) progra
 
 ##### **MS/MTech programme**
 
-We have two postgraduate programme focusing on clinical and engineering research, [M.S in Bioengineering program](https://bioe-cmcvellore.weebly.com/ms-bioengineering.html) and the [M.Tech in Clinical Engineering](https://bioe-cmcvellore.weebly.com/mtech-clinical-engineering.html). Application details can be viewed on the [Bioengineering department website](https://bioe-cmcvellore.weebly.com/academics.html).
+We have two postgraduate programme focusing on clinical and engineering research, [M.S in Bioengineering program](https://cmc-bioengg.com/education#ms-bioeng) and the [M.Tech in Clinical Engineering](https://cmc-bioengg.com/education#mtech-phd). Application details can be viewed on the [Bioengineering department website](https://cmc-bioengg.com/education).
 
 ##### **Joint Research Fellowships and Project staff positions**
 

@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import { team, alumni } from '../data/index.js';
+
+const order = ['Faculty', 'Post Doctoral Researcher', 'PhD Student', 'Project Staff', 'MS Student', 'Project Research Scientist', 'Project Associate'];
+// Section headings stay plural even when a group has only one person.
+const headings = {
+  'Post Doctoral Researcher': 'Post Doctoral Researchers',
+  'PhD Student': 'PhD Students',
+  'Project Staff': 'Project Staff',
+  'MS Student': 'MS Students',
+  'Project Research Scientist': 'Project Research Scientists',
+  'Project Associate': 'Project Associates',
+};
+// Short labels for the "jump to" links on the right.
+const navLabels = {
+  'Faculty': 'Faculty',
+  'Post Doctoral Researcher': 'Post-docs',
+  'PhD Student': 'PhD Students',
+  'MS Student': 'MS Students',
+  'Project Staff': 'Project Staff',
+  'Project Research Scientist': 'Scientists',
+  'Project Associate': 'Associates',
+};
+const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+const groups = new Map();
+for (const m of team) {
+  const k = m.position || 'Other';
+  if (!groups.has(k)) groups.set(k, []);
+  groups.get(k).push(m);
+}
+const sorted = [...groups.entries()].sort(
+  ([a], [b]) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)
+);
+---
+<Base title="People">
+  <main class="wrap wrap--wide">
+    <h2>People</h2>
+    <div class="side-layout">
+    <nav class="jump" aria-label="Jump to section">
+      <ul>
+        {sorted.map(([role]) => <li><a href={`#${slug(role)}`}>{navLabels[role] ?? headings[role] ?? role}</a></li>)}
+        {alumni.length > 0 && <li><a href="#alumni">Alumni</a></li>}
+      </ul>
+    </nav>
+    <div class="side-main">
+    {sorted.map(([role, members]) => (
+      <section id={slug(role)}>
+        <h3>{headings[role] ?? role}</h3>
+        <ul class="people">
+          {members.map((m) => (
+            <li>
+              {m.url
+                ? <a href={m.url} target="_blank" rel="noopener"><img src={`/images/teampic/${m.photo}`} alt={m.name} loading="lazy" /></a>
+                : <img src={`/images/teampic/${m.photo}`} alt={m.name} loading="lazy" />}
+              <span class="n">{m.name}</span>
+              <span class="r">{m.position}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {alumni.length > 0 && (
+      <section id="alumni">
+        <h3>Alumni</h3>
+        <div class="alumni">
+          {alumni.map((g) => (
+            <div>
+              <h4>{g.group}</h4>
+              <ul>
+                {g.members.map((m) => (
+                  <li>
+                    {/* Each comma-separated part is kept whole: if it doesn't fit, it moves to the next line. */}
+                    <span class="keep">
+                      {m.url
+                        ? <a class="n" href={m.url} target="_blank" rel="noopener">{m.name}</a>
+                        : <span class="n">{m.name}</span>}
+                      {m.years && <span class="y"> ({m.years})</span>}
+                    </span>
+                    {m.now && String(m.now).split(/,\s*/).map((part) => (
+                      <>, <span class="w keep">{part}</span></>
+                    ))}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+    </div>
+    </div>
+  </main>
+</Base>
